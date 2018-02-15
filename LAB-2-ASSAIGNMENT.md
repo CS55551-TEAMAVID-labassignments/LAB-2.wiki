@@ -40,3 +40,47 @@ Final output containing the user mail ID and the display picture of the concerne
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/04%20final%20output.png)
 
+The html registration page is appeared after executing code.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/05%20html%205%20registration%20page.png)
+
+Registering page
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/06%20registering.png)
+
+after registration login is successfull.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/07%20login%20success.png)
+
+## web page
+
+Team avid project home page.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/08%20home%20page.png)
+
+About project 
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/09%20about%20page.png)
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/10%20about.png)
+
+contact details of the team members.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/11%20contact%20page.png)
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/12%20contact%20details.png)
+
+
+## mash up
+
+after executing code the page appears.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/13%20mashup%20page%20after%20execution.png)
+
+mashup output
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/14%20mashup%20output.png)
+
+js lint code check 
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/14%20js%20lint%20code%20quality%20check.png)
