@@ -58,13 +58,13 @@ Home page for team AVID project is created. The page contains different aspects 
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/08%20home%20page.png)
 
-About project 
+There is an another option namely ABOUT US, which gives a detailed analysis about the project AVID. It consists of information such as platforms and the languages used in building the project. One can analyse project easily by having a look over this section.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/09%20about%20page.png)
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/10%20about.png)
 
-contact details of the team members.
+CONTACT US section gives information about the individuals who have worked in the project and also their contact details are displayed so that a person with quires can contact the team members using emails.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/11%20contact%20page.png)
 
