@@ -35,12 +35,12 @@ Selecting the account is redirected to the popup screen asking for the permissio
 
 
 
-Final output containing the user mail ID and the display picture of the concerned user is displayed.
+Final output containing the name of the user, mail ID and the display picture of the concerned user is displayed.
 
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/04%20final%20output.png)
 
-The html registration page is appeared after executing code.
+The html registration page is appeared after executing code which contains two sections with register section and the other with welcome guest section. Register gives scope for the new user to register with their username and password and the welcome guest gives scope for the registered user to access their account using credentials say username and password.  
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/05%20html%205%20registration%20page.png)
 
