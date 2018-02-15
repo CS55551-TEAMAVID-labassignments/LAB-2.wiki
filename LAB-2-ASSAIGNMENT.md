@@ -1,4 +1,3 @@
-![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/05%20html%205%20registration%20page.png)## LAB 2 ASSAIGNMENT 
 
 NAME : VENKATESH PONDURI
 
