@@ -44,17 +44,17 @@ The html registration page is appeared after executing code which contains two s
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/05%20html%205%20registration%20page.png)
 
-Registering page
+The screen shows the process of registration in which a guest is creating his credentials with venky as username and his private password. 
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/06%20registering.png)
 
-after registration login is successfull.
+When the registration is completed user has to login using login details. If the credentials entered in the input boxes are correct then there appears a popup message on the screen saying that you are logged in.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/07%20login%20success.png)
 
 ## web page
 
-Team avid project home page.
+Home page for team AVID project is created. The page contains different aspects such as tagline of the project and the picture representing the aim of the project in background.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-2/blob/master/documentation/08%20home%20page.png)
 
